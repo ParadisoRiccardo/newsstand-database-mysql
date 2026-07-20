@@ -3,7 +3,8 @@
 Thumbs.db
 Desktop.ini
 
-# Office temporary files
+# Office documents and temporary files
+*.docx
 ~$*.docx
 ~$*.xlsx
 ~$*.pptx
